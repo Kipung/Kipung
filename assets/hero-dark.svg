@@ -33,5 +33,5 @@
 <text x="640" y="340" class="m dim" font-size="11.0">steps →</text>
 <text x="640" y="364" class="s ink" font-size="14.0"><tspan font-weight="700">Fig. 0.</tspan> <tspan font-style="italic">A fine-tune settling (schematic).</tspan></text>
 <rect x="48" y="386" width="904" height="1" fill="#ece8df33"/>
-<text x="48" y="420" class="m cap acc">Study</text><text x="48" y="444" class="s ink" font-size="17">B.S. CS, ML &amp; AI · Apr. 2027</text><text x="366" y="420" class="m cap acc">Lab</text><text x="366" y="444" class="s ink" font-size="17">CBU AI &amp; ML Lab (CAIMLL)</text><text x="684" y="420" class="m cap acc">Next</text><text x="684" y="444" class="s ink" font-size="17">2 posters · SCCUR, Nov. 21</text>
+<text x="48" y="420" class="m cap acc">Study</text><text x="48" y="444" class="s ink" font-size="17">B.S. CS, ML &amp; AI · Apr. 2027</text><text x="366" y="420" class="m cap acc">Lab</text><text x="366" y="444" class="s ink" font-size="17">CBU AI &amp; ML Lab (CAIMLL)</text><text x="684" y="420" class="m cap acc">Focus</text><text x="684" y="444" class="s ink" font-size="17">LLM fine-tuning &amp; evaluation</text>
 </svg>
